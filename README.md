@@ -8,8 +8,8 @@
 
 | 项目名称                      | 描述                                  | 状态 |                             链接           |
 |----------                     |------                                  |------|----                                    --|
-| Quarter-Car Active Suspension | 1/4车辆主动悬架控制系统（PID/Skyhook） | 已完成 | [链接](./Quarter-Car-Active-Suspension) |
-| Steer-by-Wire Model           | 线控转向系统建模与控制                 | 已完成 |           [链接](./Steer-by-Wire-Model) |
+| Quarter-Car Active Suspension | 1/4车辆主动悬架控制系统（PID/Skyhook） | 进行中 | [链接](./Quarter-Car-Active-Suspension) |
+| Steer-by-Wire Model           | 线控转向系统建模与控制                 | 进行中 |           [链接](./Steer-by-Wire-Model) |
 | MPC-Based Chassis Control     | 基于MPC的底盘路径跟踪控制               | 进行中|           [链接](./MPC-Chassis-Control) |
 
 ## 学习路线与笔记
